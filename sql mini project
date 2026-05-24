@@ -1,0 +1,8 @@
+careate table student(
+                       stud_id INT,
+                       emp_name STRING
+);
+select
+e.emp_name,
+e.stud_id
+from student e;
